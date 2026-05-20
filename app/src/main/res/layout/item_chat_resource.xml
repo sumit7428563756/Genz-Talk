@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="40dp"
+    android:background="@drawable/bg_bottom_sheet_menu"
+    android:padding="16dp">
+
+    <!-- Photos -->
+    <LinearLayout
+        android:id="@+id/layoutPhotos"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/layoutVideos"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintHorizontal_weight="1">
+
+        <ImageView
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:background="@drawable/circle_bg"
+            android:padding="12dp"
+            android:src="@drawable/gallery"
+            app:tint="@color/mainColor"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Photos"
+            android:textSize="14sp"
+            android:layout_marginTop="6dp"
+            android:textColor="@color/auth_text_primary"/>
+    </LinearLayout>
+
+    <!-- Videos -->
+    <LinearLayout
+        android:id="@+id/layoutVideos"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        app:layout_constraintStart_toEndOf="@id/layoutPhotos"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintHorizontal_weight="1">
+
+        <ImageView
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:background="@drawable/circle_bg"
+            android:padding="12dp"
+            android:src="@drawable/play_button"
+            app:tint="@color/mainColor"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Videos"
+            android:textSize="14sp"
+            android:layout_marginTop="6dp"
+            android:textColor="@color/auth_text_primary"/>
+    </LinearLayout>
+
+    <!-- Camera -->
+    <LinearLayout
+        android:id="@+id/layoutCamera"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_marginTop="20dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/layoutAudio"
+        app:layout_constraintTop_toBottomOf="@id/layoutPhotos"
+        app:layout_constraintHorizontal_weight="1">
+
+        <ImageView
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:background="@drawable/circle_bg"
+            android:padding="12dp"
+            android:src="@drawable/camera"
+            app:tint="@color/mainColor"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Camera"
+            android:textSize="14sp"
+            android:layout_marginTop="6dp"
+            android:textColor="@color/auth_text_primary"/>
+    </LinearLayout>
+
+    <!-- Audio -->
+    <LinearLayout
+        android:id="@+id/layoutAudio"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_marginTop="20dp"
+        app:layout_constraintStart_toEndOf="@id/layoutCamera"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/layoutVideos"
+        app:layout_constraintHorizontal_weight="1">
+
+        <ImageView
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:background="@drawable/circle_bg"
+            android:padding="12dp"
+            android:src="@drawable/headphones"
+            app:tint="@color/mainColor"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Audio"
+            android:textSize="14sp"
+            android:layout_marginTop="6dp"
+            android:textColor="@color/auth_text_primary"/>
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

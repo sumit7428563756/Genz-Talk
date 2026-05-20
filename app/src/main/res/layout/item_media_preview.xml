@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="180dp"
+    android:layout_margin="6dp"
+    android:background="@color/wallet_surface">
+
+    <ImageView
+        android:id="@+id/imgMedia"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:background="@drawable/bg_media_rounded" />
+
+    <!-- Video Icon Overlay -->
+    <ImageView
+        android:id="@+id/imgVideoIcon"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_gravity="center"
+        android:src="@drawable/play_button"
+        android:visibility="gone" />
+
+    <!-- Cross Icon -->
+    <ImageView
+        android:id="@+id/imgDelete"
+        android:layout_width="25dp"
+        android:layout_height="25dp"
+        android:padding="5dp"
+        android:layout_gravity="top|end"
+        android:layout_margin="8dp"
+        android:src="@drawable/close"
+        android:background="@drawable/circle_bg"
+        android:clickable="true"
+        android:focusable="true"
+        android:tint="@color/auth_text_primary"/>
+
+</FrameLayout>

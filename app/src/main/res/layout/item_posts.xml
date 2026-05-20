@@ -1,0 +1,400 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/transparent"
+    android:paddingBottom="14dp">
+
+    <!-- Post Header -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/postHead"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/postCard"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:layout_marginTop="2dp"
+            app:cardBackgroundColor="@color/auth_social_bg"
+            app:cardCornerRadius="50dp"
+            app:cardElevation="0dp"
+            app:strokeColor="@color/auth_card_stroke"
+            app:strokeWidth="1dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <ImageView
+                android:id="@+id/postRes"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop" />
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:id="@+id/postName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:paddingTop="5dp"
+            android:text=""
+            android:textColor="@color/auth_text_primary"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toEndOf="@id/postCard"
+            app:layout_constraintTop_toTopOf="@id/postCard" />
+
+        <TextView
+            android:id="@+id/postActive"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textColor="@color/auth_text_secondary"
+            android:layout_marginStart="12dp"
+            android:textSize="12sp"
+            app:layout_constraintStart_toEndOf="@id/postCard"
+            app:layout_constraintTop_toBottomOf="@id/postName"
+            tools:ignore="NotSibling" />
+
+        <ImageView
+            android:id="@+id/dots2"
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            android:layout_marginEnd="2dp"
+            android:src="@drawable/dots"
+            app:layout_constraintBottom_toBottomOf="@id/postCard"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/postCard"
+            app:tint="@color/auth_text_primary"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+    <!-- Post Image Card -->
+<!--    <androidx.cardview.widget.CardView-->
+<!--        android:id="@+id/imageCard"-->
+<!--        android:layout_width="0dp"-->
+<!--        android:layout_height="0dp"-->
+<!--        app:layout_constraintDimensionRatio="1:1"-->
+<!--        android:layout_marginTop="12dp"-->
+<!--        app:cardCornerRadius="12dp"-->
+<!--        app:cardElevation="6dp"-->
+<!--        app:cardUseCompatPadding="true"-->
+<!--        app:layout_constraintTop_toBottomOf="@id/postHead"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent">-->
+
+<!--        <androidx.viewpager2.widget.ViewPager2-->
+<!--            android:id="@+id/postViewPager"-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content" />-->
+
+<!--    </androidx.cardview.widget.CardView>-->
+
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/imageCard"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintDimensionRatio="4:5"
+        app:layout_constraintTop_toBottomOf="@id/postHead"
+        app:layout_constraintStart_toStartOf="@id/postHead"
+        app:layout_constraintEnd_toEndOf="@id/postHead"
+        android:layout_marginTop="8dp"
+        app:cardCornerRadius="18dp"
+        app:cardElevation="0dp">
+
+        <androidx.viewpager2.widget.ViewPager2
+            android:id="@+id/postViewPager"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:overScrollMode="never"
+            android:background="@color/black"/>
+
+        <ImageView
+            android:id="@+id/bigLike"
+            android:layout_width="90dp"
+            android:layout_height="90dp"
+            android:layout_gravity="center"
+            android:src="@drawable/red_like"
+            android:visibility="gone"
+            android:scaleType="centerInside"/>
+
+    </androidx.cardview.widget.CardView>
+
+
+
+    <me.relex.circleindicator.CircleIndicator3
+        android:id="@+id/dotsIndicator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        app:ci_width="6dp"
+        app:ci_height="6dp"
+        app:ci_margin="4dp"
+        app:ci_drawable="@drawable/dot_selected"
+        app:layout_constraintTop_toBottomOf="@id/imageCard"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/postActions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="0dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginTop="6dp"
+        android:background="@android:color/transparent"
+        android:paddingStart="0dp"
+        android:paddingEnd="0dp"
+        app:layout_constraintTop_toBottomOf="@id/dotsIndicator">
+
+        <!-- LIKE CARD -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/likeCard"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:minWidth="64dp"
+            app:cardCornerRadius="50dp"
+            app:cardElevation="0dp"
+            android:forceDarkAllowed="false"
+            app:cardBackgroundColor="@color/auth_social_bg"
+            app:strokeColor="@color/auth_card_stroke"
+            app:strokeWidth="1dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/commentCard"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintHorizontal_chainStyle="packed">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/ClickLike"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:background="@android:color/transparent"
+                android:paddingStart="10dp"
+                android:paddingEnd="10dp">
+
+                <ImageView
+                    android:id="@+id/likeBtn"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@drawable/heart_like"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@+id/likeText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:text=""
+                    android:textSize="13sp"
+                    android:textColor="@color/auth_text_primary"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toEndOf="@id/likeBtn"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.cardview.widget.CardView>
+
+
+        <!-- COMMENT CARD -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/commentCard"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:minWidth="64dp"
+            android:layout_marginStart="8dp"
+            app:cardCornerRadius="50dp"
+            app:cardElevation="0dp"
+            android:forceDarkAllowed="false"
+            app:cardBackgroundColor="@color/auth_social_bg"
+            app:strokeColor="@color/auth_card_stroke"
+            app:strokeWidth="1dp"
+            app:layout_constraintStart_toEndOf="@id/likeCard"
+            app:layout_constraintEnd_toStartOf="@id/shareCard"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/ClickCmnt"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:clickable="true"
+                android:background="@android:color/transparent"
+                android:focusable="true"
+                android:paddingStart="10dp"
+                android:paddingEnd="10dp">
+
+                <ImageView
+                    android:id="@+id/commentBtn"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@drawable/comment"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:tint="@color/auth_text_primary"/>
+
+                <TextView
+                    android:id="@+id/commentText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:text=""
+                    android:textSize="13sp"
+                    android:textColor="@color/auth_text_primary"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toEndOf="@id/commentBtn"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.cardview.widget.CardView>
+
+
+        <!-- SHARE CARD -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/shareCard"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:minWidth="64dp"
+            android:layout_marginStart="8dp"
+            app:cardCornerRadius="50dp"
+            app:cardElevation="0dp"
+            android:forceDarkAllowed="false"
+            app:cardBackgroundColor="@color/auth_social_bg"
+            app:strokeColor="@color/auth_card_stroke"
+            app:strokeWidth="1dp"
+            app:layout_constraintStart_toEndOf="@id/commentCard"
+            app:layout_constraintEnd_toStartOf="@id/saveCard"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/ClickShare"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:clickable="true"
+                android:background="@android:color/transparent"
+                android:focusable="true"
+                android:paddingStart="10dp"
+                android:paddingEnd="10dp">
+
+                <ImageView
+                    android:id="@+id/shareBtn"
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:src="@drawable/share"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:tint="@color/auth_text_primary"/>
+
+                <TextView
+                    android:id="@+id/shareText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:text=""
+                    android:textSize="13sp"
+                    android:textColor="@color/auth_text_primary"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toEndOf="@id/shareBtn"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.cardview.widget.CardView>
+
+
+        <!-- SAVE CARD -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/saveCard"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:minWidth="56dp"
+            android:layout_marginStart="8dp"
+            app:cardCornerRadius="50dp"
+            app:cardElevation="0dp"
+            android:forceDarkAllowed="false"
+            app:cardBackgroundColor="@color/auth_social_bg"
+            app:strokeColor="@color/auth_card_stroke"
+            app:strokeWidth="1dp"
+            app:layout_constraintStart_toEndOf="@id/shareCard"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/ClickSave"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:clickable="true"
+                android:background="@android:color/transparent"
+                android:focusable="true"
+                android:paddingStart="10dp"
+                android:paddingEnd="10dp">
+
+                <ImageView
+                    android:id="@+id/saveBtn"
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:src="@drawable/save"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@+id/saveText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:text=""
+                    android:textSize="13sp"
+                    android:textColor="@color/auth_text_primary"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toEndOf="@id/saveBtn"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.cardview.widget.CardView>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+    <TextView
+        android:id="@+id/captionName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginStart="10dp"
+        android:text=""
+        android:textColor="@color/auth_text_primary"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/postActions"
+        app:layout_constraintEnd_toStartOf="@id/postDescription" />
+
+    <TextView
+        android:id="@+id/postDescription"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="6dp"
+        android:text=""
+        android:textColor="@color/auth_text_primary"
+        android:textSize="14sp"
+        app:layout_constraintStart_toEndOf="@id/captionName"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/captionName"
+        app:layout_constraintBottom_toBottomOf="@id/captionName" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

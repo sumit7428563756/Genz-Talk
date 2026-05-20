@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="12dp"
+    app:cardBackgroundColor="@color/white"
+    android:background="@color/white"
+    app:cardCornerRadius="20dp"
+    app:cardElevation="8dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- Profile Text -->
+        <TextView
+            android:id="@+id/profileText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Choose"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:textColor="@color/black"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Camera Icon -->
+        <ImageView
+            android:id="@+id/picCamera"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@drawable/camera"
+            app:tint="@color/black"
+            android:layout_marginStart="50dp"
+            app:layout_constraintStart_toStartOf="@id/profileText"
+            app:layout_constraintTop_toBottomOf="@id/profileText"
+            android:layout_marginTop="12dp" />
+
+        <View
+            android:id="@+id/profileClick"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:background="?android:attr/selectableItemBackground"
+            app:layout_constraintStart_toStartOf="@id/picCamera"
+            app:layout_constraintTop_toTopOf="@id/picCamera" />
+
+        <!-- Gallery Icon -->
+        <ImageView
+            android:id="@+id/picGallery"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@drawable/gallery"
+            app:tint="@color/black"
+            android:layout_marginEnd="50dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/profileText"
+            android:layout_marginTop="12dp" />
+
+        <View
+            android:id="@+id/backgroundClick"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:background="?android:attr/selectableItemBackground"
+            app:layout_constraintEnd_toEndOf="@id/picGallery"
+            app:layout_constraintTop_toTopOf="@id/picGallery" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "924642088615",
+    "project_id": "genz-talks",
+    "storage_bucket": "genz-talks.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:924642088615:android:5b7f0b3e3507c789702d82",
+        "android_client_info": {
+          "package_name": "com.genz.genztalks"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8Z7nE7zTjYzMVoDmt0seGGEJMhtqbaPM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

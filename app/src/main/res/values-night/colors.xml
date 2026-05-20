@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="auth_bg_start">#0F1020</color>
+    <color name="auth_bg_end">#18152D</color>
+    <color name="auth_orb_one">#66336BFF</color>
+    <color name="auth_orb_two">#6640D0C3</color>
+    <color name="auth_card_bg">#CC1B1D36</color>
+    <color name="auth_card_stroke">#40E9ECFF</color>
+    <color name="auth_input_bg">#D91E203B</color>
+    <color name="auth_input_hint">#A6C2C8EB</color>
+    <color name="auth_input_stroke">#66A879FF</color>
+    <color name="auth_text_primary">#FFF7F8FF</color>
+    <color name="auth_text_secondary">#B3C2C8EB</color>
+    <color name="auth_accent">#A879FF</color>
+    <color name="auth_accent_alt">#48D7CA</color>
+    <color name="auth_divider">#33DCE2FF</color>
+    <color name="auth_social_bg">#40212440</color>
+    <color name="wallet_page_bg">#171A22</color>
+    <color name="wallet_surface">#222734</color>
+    <color name="wallet_surface_stroke">#1FFFFFFF</color>
+    <color name="wallet_brand">#7D8FFF</color>
+    <color name="wallet_text_primary">#F7F8FF</color>
+    <color name="wallet_text_secondary">#A8AEC2</color>
+    <color name="wallet_balance_label">#DCE3FF</color>
+    <color name="wallet_balance_amount">#FFFFFF</color>
+    <color name="wallet_quick_action_pill">#33FFFFFF</color>
+    <color name="wallet_quick_action_text">#FFFFFF</color>
+    <color name="wallet_balance_gradient_start">#4B5FCA</color>
+    <color name="wallet_balance_gradient_end">#603EA8</color>
+    <color name="wallet_tab_selected">#2C3244</color>
+    <color name="wallet_type_chip_bg">#2B3040</color>
+</resources>

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="background">#2B323C</color>
+    <color name="mainColor">#d639b6</color>
+    <color name="material_sky_blue">#03A9F4</color>
+    <color name="sky_blue_dark">#0288D1</color>
+    <color name="sky_blue_light">#81D4FA</color>
+    <color name="sky_blue">#4FC3F7</color>
+
+    <color name="baby_pink">#FCE4EC</color>
+
+    <!-- Basic green -->
+        <color name="green">#00FF00</color>
+
+        <!-- Dark green -->
+        <color name="dark_green">#006400</color>
+
+        <!-- Light green -->
+        <color name="light_green">#90EE90</color>
+
+        <!-- Material Green (example) -->
+        <color name="green_500">#4CAF50</color>
+
+    <color name="gray_light">#E0E0E0</color>
+    <color name="gray_medium">#9E9E9E</color>
+    <color name="gray_dark">#616161</color>
+
+    <color name="primary">#d639b6</color>
+    <color name="primary_dark">#E1CA00</color>
+    <color name="primary_text">#212121</color>
+    <color name="secondary_text">#757575</color>
+    <color name="input_background">#ECECEC</color>
+    <color name="icon_background">#33FFFFFF</color>
+    <color name="error">#B00028</color>
+    <color name="received_message_background">#090D16</color>
+    <color name="instagram_story">#E1306C</color>
+
+    <color name="red_color">#FF0000</color>
+
+
+    <color name="pink_light">#F8BBD0</color>
+    <color name="pink_soft">#F48FB1</color>
+    <color name="pink_medium">#EC407A</color>
+    <color name="pink_dark">#D81B60</color>
+    <color name="pink_deep">#AD1457</color>
+
+    <color name="auth_bg_start">#F7F8FE</color>
+    <color name="auth_bg_end">#F4EEFF</color>
+    <color name="auth_orb_one">#66E8DCFF</color>
+    <color name="auth_orb_two">#66FFDAD5</color>
+    <color name="auth_card_bg">#F2FFFFFF</color>
+    <color name="auth_card_stroke">#1A1D334D</color>
+    <color name="auth_input_bg">#FFFFFFFF</color>
+    <color name="auth_input_hint">#8A566079</color>
+    <color name="auth_input_stroke">#26A248F3</color>
+    <color name="auth_text_primary">#FF1A1730</color>
+    <color name="auth_text_secondary">#99566079</color>
+    <color name="auth_accent">#A248F3</color>
+    <color name="auth_accent_alt">#4D96FF</color>
+    <color name="auth_divider">#1A566079</color>
+    <color name="auth_social_bg">#E6FFFFFF</color>
+
+    <color name="wallet_page_bg">#F6F7FB</color>
+    <color name="wallet_surface">#FFFFFFFF</color>
+    <color name="wallet_surface_stroke">#0F1F2A44</color>
+    <color name="wallet_brand">#4D6BFF</color>
+    <color name="wallet_text_primary">#171A22</color>
+    <color name="wallet_text_secondary">#7C8398</color>
+    <color name="wallet_balance_label">#DCE3FF</color>
+    <color name="wallet_balance_amount">#FFFFFF</color>
+    <color name="wallet_quick_action_pill">#33FFFFFF</color>
+    <color name="wallet_quick_action_text">#FFFFFF</color>
+    <color name="wallet_balance_gradient_start">#5D77FF</color>
+    <color name="wallet_balance_gradient_end">#7D56E8</color>
+    <color name="wallet_tab_selected">#EEF1FF</color>
+    <color name="wallet_type_chip_bg">#F2F4FA</color>
+
+    <!-- Dialog tokens (shared across modal popups) -->
+    <color name="dialog_surface">#FFFFFFFF</color>
+    <color name="dialog_stroke">#14000000</color>
+    <color name="dialog_title">#FF1A1730</color>
+    <color name="dialog_body">#99566079</color>
+    <color name="dialog_icon_offline_bg">#FFF1EC</color>
+    <color name="dialog_icon_offline_tint">#E84C3D</color>
+    <color name="dialog_icon_busy_bg">#FFF5E0</color>
+    <color name="dialog_icon_busy_tint">#E89B2B</color>
+    <color name="dialog_cancel_bg">#F4F2F9</color>
+    <color name="dialog_cancel_text">#3D3A55</color>
+    <color name="dialog_cancel_stroke">#1A1D334D</color>
+
+</resources>
